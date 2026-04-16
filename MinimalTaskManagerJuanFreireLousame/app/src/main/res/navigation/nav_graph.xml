@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/taskListFragment">
+
+    <!-- LISTA DE TAREAS -->
+    <fragment
+        android:id="@+id/taskListFragment"
+        android:name="com.myapplication.TaskListFragment"
+        android:label="@string/title_task_list"
+        tools:layout="@layout/fragment_task_list">
+
+        <action
+            android:id="@+id/action_taskListFragment_to_taskDetailFragment"
+            app:destination="@id/taskDetailFragment" />
+
+        <action
+            android:id="@+id/action_taskListFragment_to_taskFormFragment"
+            app:destination="@id/taskFormFragment" />
+    </fragment>
+
+    <!-- DETALLE DE TAREA -->
+    <fragment
+        android:id="@+id/taskDetailFragment"
+        android:name="com.myapplication.TaskDetailFragment"
+        android:label="@string/title_task_detail"
+        tools:layout="@layout/fragment_task_detail">
+
+        <argument
+            android:name="taskId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+        <action
+            android:id="@+id/action_taskDetailFragment_to_taskFormFragment"
+            app:destination="@id/taskFormFragment" />
+    </fragment>
+
+    <!-- FORMULARIO -->
+    <fragment
+        android:id="@+id/taskFormFragment"
+        android:name="com.myapplication.TaskFormFragment"
+        android:label="@string/title_task_form"
+        tools:layout="@layout/fragment_task_form">
+
+        <argument
+            android:name="taskId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+</navigation>

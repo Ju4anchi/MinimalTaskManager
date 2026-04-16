@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MinimalTaskManagerJuanFreireLousame</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_category">Select Category</string>
+    <string name="hint_due_date">Due Date</string>
+    <string name="label_done">Completed</string>
+    <string name="action_save">Save</string>
+    <string name="empty_tasks">No task Available</string>
+    <string name="action_add_task">Add Task</string>
+    <string name="title_task_details">Task details</string>
+    <string name="status_done">Completed</string>
+    <string name="status_pending">Pending</string>
+    <string name="label_due_date">Due Date: %1$s</string>
+    <string name="action_edit">Edit</string>
+    <string name="select_due_date">Select DueDate</string>
+    <string name="title_task_list">Task list</string>
+    <string name="title_task_detail">Task detail</string>
+    <string name="title_task_form">Task form</string>
+    <string name="action_delte">Delete</string>
+
+
+
+</resources>

@@ -1,0 +1,19 @@
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data />
+
+    <TextView
+        android:id="@+id/textHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:paddingHorizontal="16dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@color/colorSecondaryContainer"
+        android:textColor="@color/colorOnSecondary"
+        android:elevation="2dp"
+        android:translationZ="2dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp" />
+</layout>

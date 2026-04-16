@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--Tema principal (Material 3)-->
+    <style name="Theme.MinimalTaskManager" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- ====== Color scheme (Material 3) ====== -->
+        <!-- Primary -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimary</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/colorOnSecondary</item>
+
+        <!-- Surface / background (en M3 se trabaja con Surface) -->
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+
+        <!-- Opcional pero útil para inputs/cards -->
+        <item name="colorOutline">@color/colorSecondary</item>
+
+        <!-- ====== System bars ====== -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+
+        <!-- ====== Typography (sin tamaños hardcodeados en layouts) ====== -->
+        <item name="textAppearanceTitleLarge">@style/TextTitle</item>
+        <item name="textAppearanceBodyLarge">@style/TextBody</item>
+    </style>
+
+    <!-- Text appearances -->
+    <style name="TextTitle" parent="TextAppearance.Material3.TitleLarge" />
+    <style name="TextBody" parent="TextAppearance.Material3.BodyLarge" />
+
+</resources>

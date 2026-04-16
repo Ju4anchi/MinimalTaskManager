@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================================================== -->
+    <!-- 🎨 Paleta Forest Calm – verdes naturales y relajantes -->
+    <!-- ===================================================== -->
+
+    <!-- Colores principales -->
+    <color name="colorPrimary">#388E3C</color>
+    <color name="colorPrimaryDark">#2E7D32</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#C8E6C9</color>
+
+    <!-- Colores secundarios -->
+    <color name="colorSecondary">#81C784</color>
+    <color name="colorOnSecondary">#1B5E20</color>
+    <color name="colorSecondaryContainer">#A5D6A7</color>
+
+    <!-- Fondo y texto -->
+    <color name="colorBackground">#E8F5E9</color>
+    <color name="colorOnBackground">#1B5E20</color>
+
+    <!-- Superficie -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#000000</color>
+    <color name="colorOnSurfaceVariant">#FFB0BEC5</color>
+
+    <!-- Tonos complementarios opcionales -->
+    <color name="colorAccent">#66BB6A</color>
+    <color name="colorHintText">#9E9E9E</color>
+    <color name="colorDivider">#BDBDBD</color>
+
+</resources>
